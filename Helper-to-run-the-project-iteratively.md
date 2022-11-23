@@ -13,6 +13,13 @@ or all together :
 mvn clean package -DskipTests; ./bin/generate-samples.sh bin/configs/jetbrains-http-client-petstore-new.yaml
 ```
 
+--- 
+
+Editor : https://editor-next.swagger.io/
+Definition used : https://raw.githubusercontent.com/OpenAPITools/openapi-generator/master/modules/openapi-generator/src/test/resources/3_0/petstore.yaml
+
+---
+
 Code is in 
 
 ```
