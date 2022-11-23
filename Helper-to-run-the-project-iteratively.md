@@ -35,6 +35,7 @@ and output is in
 
 ```
 samples/client/petstore/jetbrains/http/client
+(and samples/client/petstore/jetbrains-bkp/http/client)
 PetApi.http
 StoreApi.http
 UserApi.http
