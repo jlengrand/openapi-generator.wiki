@@ -51,3 +51,9 @@ Generate output for Adyen from CLI
 ```
 java -jar modules/openapi-generator-cli/target/openapi-generator-cli.jar generate  -i ../adyen/adyen-openapi/yaml/ManagementService-v1.yaml -o outAdyen -g jetbrains-http-client
 ```
+
+Debug 
+
+```
+./bin/generate-samples.sh bin/configs/jetbrains-http-client-petstore-new.yaml -- --global-property debugOperations=true > report
+```
