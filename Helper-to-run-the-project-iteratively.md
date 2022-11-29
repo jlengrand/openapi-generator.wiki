@@ -45,3 +45,9 @@ README.md
 Full list of variables in operations : 
 
 https://github.com/openapitools/openapi-generator/wiki/Mustache-Template-Variables
+
+Generate output for Adyen from CLI
+
+```
+java -jar modules/openapi-generator-cli/target/openapi-generator-cli.jar generate  -i ../adyen/adyen-openapi/yaml/ManagementService-v1.yaml -o outAdyen -g jetbrains-http-client
+```
