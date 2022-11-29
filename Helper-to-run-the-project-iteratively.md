@@ -41,3 +41,7 @@ StoreApi.http
 UserApi.http
 README.md
 ```
+
+Full list of variables in operations : 
+
+https://github.com/openapitools/openapi-generator/wiki/Mustache-Template-Variables
