@@ -57,3 +57,11 @@ Debug
 ```
 ./bin/generate-samples.sh bin/configs/jetbrains-http-client-petstore-new.yaml -- --global-property debugOperations=true > report
 ```
+
+
+
+OpenAPI Examples : 
+
+* GitHub : https://github.com/github/rest-api-description
+* Stripe : https://github.com/stripe/openapi
+* Netlify : https://github.com/netlify/open-api
