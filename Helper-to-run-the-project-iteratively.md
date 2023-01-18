@@ -1,3 +1,6 @@
+Useful page : https://openapi.tools/
+
+
 Writing this mostly because I don't want to pollute the repo with a .sh file that I'll have to ignore 😊.
 
 To recompile and regenerate : 
