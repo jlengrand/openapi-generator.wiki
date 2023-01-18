@@ -1,6 +1,6 @@
-The PR : https://github.com/OpenAPITools/openapi-generator/pull/14477
-The issue : https://github.com/OpenAPITools/openapi-generator/issues/14480
-Contributing : https://github.com/openapitools/openapi-generator/blob/master/CONTRIBUTING.md
+* The PR : https://github.com/OpenAPITools/openapi-generator/pull/14477
+* The issue : https://github.com/OpenAPITools/openapi-generator/issues/14480
+* Contributing : https://github.com/openapitools/openapi-generator/blob/master/CONTRIBUTING.md
 
 ---
 
