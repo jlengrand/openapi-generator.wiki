@@ -5,6 +5,7 @@ This repo proposes a minimal OpenAPI generator for the [Jetbrains HTTP Client](h
 
 * The open [PR](https://github.com/OpenAPITools/openapi-generator/pull/14477) on the main project
 * The open [Feature Request](https://github.com/OpenAPITools/openapi-generator/issues/14480) on the main project
+* *[An example of generated HTTP Client file for the Petstore](https://github.com/OpenAPITools/openapi-generator/blob/16a320dabd52c4596f918825c0870ba5907b9ed9/samples/client/petstore/jetbrains/http/client/Apis/PetApi.http)*
 
 # Why
 
