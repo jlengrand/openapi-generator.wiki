@@ -1,4 +1,12 @@
+The PR : https://github.com/OpenAPITools/openapi-generator/pull/14477
+The issue : https://github.com/OpenAPITools/openapi-generator/issues/14480
+Contributing : https://github.com/openapitools/openapi-generator/blob/master/CONTRIBUTING.md
+
+---
+
 Useful page : https://openapi.tools/
+
+---
 
 
 Writing this mostly because I don't want to pollute the repo with a .sh file that I'll have to ignore 😊.
